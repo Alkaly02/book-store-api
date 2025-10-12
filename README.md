@@ -36,6 +36,9 @@ Avant de commencer, assurez-vous d’avoir installé :
 
 ```bash
 git clone https://github.com/Alkaly02/book-store-api.git
+```
+### Lancer le projet
+```bash
 cd book-store-api
 mvn clean install
 mvn spring-boot:run
