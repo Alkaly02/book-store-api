@@ -11,7 +11,8 @@ Il expose une **API RESTful** qui permet d’effectuer les opérations CRUD (Cre
 - **Spring Boot 3.x**
 - **Spring Web**
 - **Spring Data JPA**
-- **Spring Security** *(optionnel)*
+- **JWT**
+- **Spring Security**
 - **MySQL**
 - **Maven**
 - **Lombok**
