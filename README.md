@@ -1,7 +1,7 @@
 # Catalogue de Livres – Backend (Spring Boot + MySQL)
 
 Ce projet est une application **Spring Boot** permettant de gérer un **catalogue de livres**.  
-Il expose une **API RESTful** qui permet d’effectuer les opérations CRUD (Create, Read, Update, Delete) sur les livres et les utilisateurs.
+Il expose une **API RESTful** qui permet d’effectuer les opérations CRUD (Create, Read, Update, Delete) sur les livres.
 
 ---
 
