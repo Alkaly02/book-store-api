@@ -34,5 +34,8 @@ Avant de commencer, assurez-vous d’avoir installé :
 ###  Cloner le projet
 
 ```bash
-git clone https://github.com/<votre-utilisateur>/<votre-projet>.git
-cd <votre-projet>
+git clone https://github.com/Alkaly02/book-store-api.git
+cd book-store-api
+mvn clean install
+mvn spring-boot:run
+```
